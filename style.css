@@ -47,7 +47,7 @@ body{
     justify-content: space-around;
     align-items: center;
     padding: 60px 40px;
-    background-color: white;
+    background-color: rgb(220, 213, 213);
 }
 
 .hero-text{
@@ -152,7 +152,7 @@ body{
 }
 
 .card button:hover{
-    background-color: #1ebacc;
+    background-color: #28eb4f;
 }
 
 footer{
